@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobConnect Care</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:linear-gradient(135deg,#c8e6c9,#bbdefb);
+display:flex;
+justify-content:center;
+padding:20px 0;
+}
+
+/* Mobile Frame */
+.app{
+width:100%;
+max-width:430px;
+background:linear-gradient(180deg,#f1f8f6,#eef4fb);
+border-radius:32px;
+overflow:hidden;
+box-shadow:0 25px 60px rgba(0,0,0,0.15);
+position:relative;
+min-height:95vh;
+}
+
+.header{
+padding:20px;
+background:linear-gradient(135deg,#1b5e20,#1565c0);
+color:white;
+}
+
+.header h1{
+font-size:18px;
+font-weight:600;
+}
+
+.section{
+display:none;
+padding:20px;
+padding-bottom:110px;
+}
+
+.section.active{
+display:block;
+}
+
+h2{
+font-size:16px;
+margin-bottom:8px;
+font-weight:600;
+color:#1f2937;
+}
+
+p{
+font-size:13px;
+line-height:1.6;
+color:#374151;
+margin-bottom:8px;
+}
+
+.card{
+background:white;
+border-radius:18px;
+padding:16px;
+margin-bottom:16px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.card img{
+width:100%;
+border-radius:14px;
+margin-bottom:12px;
+}
+
+.btn{
+display:block;
+text-align:center;
+margin-top:12px;
+padding:11px;
+border-radius:14px;
+background:linear-gradient(90deg,#2e7d32,#1976d2);
+color:white;
+font-size:13px;
+text-decoration:none;
+font-weight:500;
+}
+
+.badge{
+display:inline-block;
+padding:4px 8px;
+border-radius:10px;
+font-size:11px;
+background:#e3f2fd;
+margin-top:5px;
+}
+
+/* Bottom Nav */
+.bottom-nav{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-around;
+padding:14px 0;
+border-top:1px solid #e5e7eb;
+}
+
+.bottom-nav button{
+background:none;
+border:none;
+font-size:11px;
+font-weight:500;
+color:#2e7d32;
+}
+
+.bottom-nav button.active{
+background:#e6f4ea;
+padding:6px 14px;
+border-radius:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="header">
+<h1>JobConnect Care</h1>
+</div>
+
+<!-- HOME -->
+<div id="home" class="section active">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1556761175-b413da4baf72">
+<h2>Career Starts With Care</h2>
+<p>
+JobConnect.Care adalah platform pengembangan karier berbasis kesejahteraan 
+yang membantu generasi muda menemukan arah sebelum memasuki dunia kerja.
+</p>
+<p>
+Kami tidak hanya fokus pada penempatan kerja, tetapi juga 
+career mapping, kesiapan mental, dan strategi pengembangan berkelanjutan.
+</p>
+<p>
+Dengan pendekatan career-first, kami memastikan setiap individu 
+siap secara emosional, kompetensi, dan nilai sebelum bekerja.
+</p>
+<a class="btn">Mulai Konseling</a>
+</div>
+
+<div class="card">
+<h2>Mengapa Ini Penting?</h2>
+<p>
+Hampir 10 juta pemuda Indonesia berada dalam status NEET. 
+Burnout dan pekerjaan non-standar menjadi risiko utama generasi muda.
+</p>
+<p>
+JobConnect Care hadir sebagai solusi holistik untuk mengurangi mismatch karier.
+</p>
+</div>
+
+</div>
+
+<!-- PROFILE -->
+<div id="profile" class="section">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+<h2>Profil Karier Anda</h2>
+<p>Status: Fresh Graduate</p>
+<p>Minat: Teknologi & Pendidikan</p>
+<p>Target: Remote Company dengan budaya sehat</p>
+<a class="btn">Edit Profil</a>
+</div>
+
+<div class="card">
+<h2>Progress Journey</h2>
+<p>✔ Career Mapping</p>
+<p>✔ CV Review</p>
+<p>✔ LinkedIn Optimization</p>
+<p>⬜ Interview Simulation</p>
+</div>
+
+</div>
+
+<!-- HUB -->
+<div id="hub" class="section">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c">
+<h2>Career Counseling</h2>
+<p>Sesi 1-on-1 untuk arah karier dan burnout recovery.</p>
+<a class="btn">Jadwalkan</a>
+</div>
+
+<div class="card">
+<h2>Career Assessment</h2>
+<p>Mapping skill gap dan rekomendasi jalur karier.</p>
+<a class="btn">Mulai Assessment</a>
+</div>
+
+</div>
+
+<!-- PROGRAMS -->
+<div id="programs" class="section">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<h2>Fresh Graduate Program</h2>
+<p>Persiapan entry-level, simulasi interview, dan strategi portfolio.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+<h2>Career Re-entry</h2>
+<p>Pendampingan untuk kembali bekerja dengan percaya diri.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+<h2>Skill Development</h2>
+<p>Pelatihan singkat berbasis kebutuhan industri Indonesia.</p>
+</div>
+
+</div>
+
+<!-- JOBS -->
+<div id="jobs" class="section">
+
+<div class="card">
+<h2>TechCare Inc</h2>
+<p>Remote • UI/UX Designer</p>
+<span class="badge">Mental Health Support</span>
+<a class="btn">Apply</a>
+</div>
+
+<div class="card">
+<h2>EduGrow</h2>
+<p>Hybrid • Content Strategist</p>
+<a class="btn">Apply</a>
+</div>
+
+<div class="card">
+<h2>HealthTech ID</h2>
+<p>Onsite • HR Associate</p>
+<a class="btn">Apply</a>
+</div>
+
+<div class="card">
+<h2>FinPro Indonesia</h2>
+<p>Remote • Data Analyst</p>
+<a class="btn">Apply</a>
+</div>
+
+<div class="card">
+<h2>CreativeLabs</h2>
+<p>Hybrid • Digital Marketing Officer</p>
+<a class="btn">Apply</a>
+</div>
+
+</div>
+
+<!-- TESTIMONI -->
+<div id="testimoni" class="section">
+
+<div class="card">
+<h2>Rina – Product Designer</h2>
+<p>
+Setelah mengikuti mentoring selama 2 bulan, 
+saya berhasil diterima di startup Singapura dengan sistem remote.
+</p>
+</div>
+
+<div class="card">
+<h2>Andi – Data Analyst</h2>
+<p>
+Career mapping membantu saya memahami skill gap dan meningkatkan portfolio.
+Sekarang saya bekerja di perusahaan fintech nasional.
+</p>
+</div>
+
+<div class="card">
+<h2>Maria – HR Officer</h2>
+<p>
+Program re-entry membantu saya kembali bekerja setelah 3 tahun break.
+</p>
+</div>
+
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+<button onclick="show('home')" class="active">Home</button>
+<button onclick="show('profile')">Profile</button>
+<button onclick="show('hub')">Hub</button>
+<button onclick="show('programs')">Programs</button>
+<button onclick="show('jobs')">Jobs</button>
+<button onclick="show('testimoni')">Review</button>
+</div>
+
+</div>
+
+<script>
+function show(id){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.querySelectorAll('.bottom-nav button').forEach(b=>b.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+event.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>
